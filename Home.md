@@ -1,5 +1,7 @@
 Welcome to the Web-Coding-Directory wiki!
 
+* [DEV Community](https://dev.to/)
+
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
 
 * [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
