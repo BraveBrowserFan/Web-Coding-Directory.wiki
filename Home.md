@@ -1,5 +1,7 @@
 Welcome to the Web-Coding-Directory wiki!
 
+* [CSS-Tricks - Tips, Tricks, and Techniques on using Cascading Style](https://css-tricks.com/ease-out-in-ease-in-out/)
+
 * [DEV Community](https://dev.to/)
 
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
