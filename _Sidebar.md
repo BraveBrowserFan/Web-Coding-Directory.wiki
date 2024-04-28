@@ -5,5 +5,6 @@
 [GitHub - Jai-Community/Jai-Community-Library: Tutorials and Che](https://github.com/Jai-Community/Jai-Community-Library)
 
 [Ollama](https://ollama.com/)
+
 [Open WebUI](https://openwebui.com/) - [🏡 Home | Open WebUI](https://docs.openwebui.com/) 
 
