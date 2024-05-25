@@ -10,4 +10,4 @@
 
 [Open WebUI](https://openwebui.com/) - [🏡 Home | Open WebUI](https://docs.openwebui.com/) 
 
-[TWiT Tech Podcast Network](https://www.youtube.com/twit) - [TWIT Community](https://www.twit.community/)
+[TWiT Tech Podcast Network](https://www.youtube.com/twit) - [twit.tv - Podcast](https://twit.tv/shows?shows_active=1) [TWIT Community](https://www.twit.community/)
