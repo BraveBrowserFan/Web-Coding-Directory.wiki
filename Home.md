@@ -1,4 +1,4 @@
-* Welcome to the Web-Coding-Directory wiki!
+Welcome to the Web-Coding-Directory wiki!
 
 * [BGforge](https://bgforge.net/) (Modding Infinity Engine, Fallout and other games)
 
