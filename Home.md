@@ -8,7 +8,11 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
 
+* [Online Markdown Editor - Dillinger, the Last Markdown Editor ever.](https://dillinger.io/)](https://dillinger.io/)
+
 * [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
+
+* [StackEdit – In-browser Markdown editor](https://stackedit.io/)](https://stackedit.io)
 
 * [regex101: build, test, and debug regex](https://regex101.com/)
 * [Regex Tutorial—From Regex 101 to Advanced Regex](https://www.rexegg.com/)
