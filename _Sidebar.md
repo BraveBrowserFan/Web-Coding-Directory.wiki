@@ -7,7 +7,7 @@
 
 [GitHub - Jai-Community/Jai-Community-Library: Tutorials and Che](https://github.com/Jai-Community/Jai-Community-Library)
 
-[Global IT Products & Network Solutions Provider | Black Box](https://www.blackbox.com/en-us)(https://www.blackbox.ai/)
+[Global IT Products & Network Solutions Provider | Black Box](https://www.blackbox.com/en-us)
 
 [Ollama](https://ollama.com/)
 
