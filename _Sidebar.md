@@ -1,3 +1,4 @@
+
 [DEV Community](https://dev.to/)
 
 [Github - Driver Store Explorer](https://github.com/lostindark/DriverStoreExplorer)  - [christitus - drivers-in-windows](https://christitus.com/drivers-in-windows/) - [Managing Drivers in Windows](https://www.youtube.com/watch?v=R5RAgqB6YxM)
@@ -6,8 +7,12 @@
 
 [GitHub - Jai-Community/Jai-Community-Library: Tutorials and Che](https://github.com/Jai-Community/Jai-Community-Library)
 
+[Global IT Products & Network Solutions Provider | Black Box](https://www.blackbox.com/en-us)(https://www.blackbox.ai/)
+
 [Ollama](https://ollama.com/)
 
 [Open WebUI](https://openwebui.com/) - [🏡 Home | Open WebUI](https://docs.openwebui.com/) 
 
 [TWiT Tech Podcast Network](https://www.youtube.com/twit) - [twit.tv - Podcast](https://twit.tv/shows?shows_active=1) [TWIT Community](https://www.twit.community/)
+
+[Perplexity](https://www.perplexity.ai/)
