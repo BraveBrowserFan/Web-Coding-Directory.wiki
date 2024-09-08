@@ -15,6 +15,7 @@
 
 [Open WebUI](https://openwebui.com/) - [🏡 Home | Open WebUI](https://docs.openwebui.com/) 
 
+[Perplexity](https://www.perplexity.ai/)
+
 [TWiT Tech Podcast Network](https://www.youtube.com/twit) - [twit.tv - Podcast](https://twit.tv/shows?shows_active=1) [TWIT Community](https://www.twit.community/)
 
-[Perplexity](https://www.perplexity.ai/)
