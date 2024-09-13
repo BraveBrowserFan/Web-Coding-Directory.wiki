@@ -11,6 +11,8 @@
 
 [Global IT Products & Network Solutions Provider | Black Box](https://www.blackbox.com/en-us)
 
+[How to block Ads on Twitch - 2024 uBlock Script](https://www.youtube.com/watch?v=6imqYTDb6RY) - [Twitch Ads Solutions](https://github.com/pixeltris/TwitchAdSolutions?tab=readme-ov-file#applying-a-script-ublock-origin)
+
 [Ollama](https://ollama.com/)
 
 [Open WebUI](https://openwebui.com/) - [🏡 Home | Open WebUI](https://docs.openwebui.com/) 
