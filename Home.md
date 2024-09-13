@@ -2,6 +2,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [BGforge](https://bgforge.net/) (Modding Infinity Engine, Fallout and other games)
 
+* [cppreference.com](https://en.cppreference.com/w/c/experimental/dynamic/strdup)
+
 * [CSS-Tricks - Tips, Tricks, and Techniques on using Cascading Style](https://css-tricks.com/ease-out-in-ease-in-out/)
 
 * [DEV Community](https://dev.to/)
