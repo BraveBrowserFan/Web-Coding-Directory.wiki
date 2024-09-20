@@ -6,9 +6,9 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [CSS-Tricks - Tips, Tricks, and Techniques on using Cascading Style](https://css-tricks.com/ease-out-in-ease-in-out/)
 
-* [JetBrains: Essential tools for software developers and teams](https://www.jetbrains.com/)
-
 * [DEV Community](https://dev.to/)
+
+* [JetBrains: Essential tools for software developers and teams](https://www.jetbrains.com/)
 
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
 
