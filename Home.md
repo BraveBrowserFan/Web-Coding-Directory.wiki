@@ -12,6 +12,19 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [How to migrate applications in Windows between 2 PCs with Winget](https://www.youtube.com/watch?v=KRUz4-4mC9Y)
 
+{
+            "$scechema"  :  "https//aka.ms./winget-packages.schema.2.0.json
+            "CreationDate" : "2022-18-14T06:33:43.613-00:00",
+"Sourcces: :
+[
+
+         {
+                           "PackageIndentifier" : Advanced SystemCare Ultimate
+
+         {,  
+         {
+
+
 * [JetBrains: Essential tools for software developers and teams](https://www.jetbrains.com/)
 
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
