@@ -10,6 +10,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
 
+* [How to migrate applications in Windows between 2 PCs with Winget](https://www.youtube.com/watch?v=KRUz4-4mC9Y)
+
 * [JetBrains: Essential tools for software developers and teams](https://www.jetbrains.com/)
 
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
