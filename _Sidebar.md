@@ -17,6 +17,8 @@
 
 [How to block Ads on Twitch - 2024 uBlock Script](https://www.youtube.com/watch?v=6imqYTDb6RY) - [Twitch Ads Solutions](https://github.com/pixeltris/TwitchAdSolutions?tab=readme-ov-file#applying-a-script-ublock-origin)
 
+[Llama Coder – AI Code Generator](https://llamacoder.together.ai/)
+
 [Mozilla Support](https://support.mozilla.org/en-US/)
 
 [Ollama](https://ollama.com/)
