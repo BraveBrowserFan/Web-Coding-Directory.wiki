@@ -1,5 +1,9 @@
 Welcome to the Web-Coding-Directory wiki!
 
+* [bolt.new](https://bolt.new/)
+
+* [Chat Blackbox: AI Code Generation, Code Chat, Code Search](https://www.blackbox.ai/)
+
 * [BGforge](https://bgforge.net/) (Modding Infinity Engine, Fallout and other games)
 
 * [cppreference.com](https://en.cppreference.com/w/c/experimental/dynamic/strdup)
