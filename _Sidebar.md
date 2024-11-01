@@ -29,3 +29,27 @@
 
 [TWiT Tech Podcast Network](https://www.youtube.com/twit) - [twit.tv - Podcast](https://twit.tv/shows?shows_active=1) [TWIT Community](https://www.twit.community/)
 
+-------
+
+Twitch.TV and Youtube Tech Streamers
+
+Twitch TV Tech Streams
+
+* [ACEconsoleRepairs](https://www.twitch.tv/aceconsolerepairs)
+
+[Computer Booter](https://www.twitch.tv/computerbooter)
+
+Youtube Tech Streams
+
+* [ACE Console Repairs 🇦🇺 - YouTube](https://www.youtube.com/@aceconsolerepairs)
+
+* [ Computer Booter](https://www.youtube.com/channel/UCPWknjnQNOwSD15nNh4rhLg)
+
+Tech Business
+
+* [Playstation – Xbox – Nintendo ACE Console Repairs](https://aceconsolerepairs.com.au/)
+
+* [Computer Booter](https://www.computerbooter.com/)
+
+
+
