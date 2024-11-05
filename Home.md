@@ -14,6 +14,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [DEV Community](https://dev.to/)
 
+* [DevDocs API Documentation](https://devdocs.io/)
+
 * [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
 
 * [How to migrate applications in Windows between 2 PCs with Winget](https://www.youtube.com/watch?v=KRUz4-4mC9Y)
