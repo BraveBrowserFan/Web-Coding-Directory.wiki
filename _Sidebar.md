@@ -31,6 +31,18 @@
 
 -------
 
+Socials
+
+[Reddit - Brave](https://www.reddit.com/r/brave/)
+
+[Reddit - Brave Browser](https://www.reddit.com/r/brave_browser/)
+
+[Reddit - Firefox ](https://www.reddit.com/r/firefox/)
+
+[Reddit- Zen Browser](https://www.reddit.com/r/zen_browser/)
+
+-------
+
 Twitch.TV and Youtube Tech Streamers
 
 [My Twitch.TV Followers](https://github.com/BraveBrowserFan/the_gaming_skulls/wiki)
