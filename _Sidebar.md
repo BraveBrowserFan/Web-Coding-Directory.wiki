@@ -39,6 +39,8 @@ Socials
 
 [Reddit - Firefox ](https://www.reddit.com/r/firefox/)
 
+[Reddit - Firefox Browser](https://www.reddit.com/r/firefoxBrowser/)
+
 [Reddit- Zen Browser](https://www.reddit.com/r/zen_browser/)
 
 -------
