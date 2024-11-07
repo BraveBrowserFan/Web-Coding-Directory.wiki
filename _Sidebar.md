@@ -33,21 +33,6 @@
 
 Twitch.TV and Youtube Tech Streamers
 
-Twitch TV Tech Streams
-
-* [ACEconsoleRepairs](https://www.twitch.tv/aceconsolerepairs)
-* [Computer Booter](https://www.twitch.tv/computerbooter)
-* [rw_grim](https://www.twitch.tv/rw_grim)
-
-Youtube Tech Streams
-
-* [ACE Console Repairs 🇦🇺 - YouTube](https://www.youtube.com/@aceconsolerepairs)
-* [Computer Booter](https://www.youtube.com/channel/UCPWknjnQNOwSD15nNh4rhLg)
-
-Tech Business
-
-* [Playstation – Xbox – Nintendo ACE Console Repairs](https://aceconsolerepairs.com.au/)
-* [Computer Booter](https://www.computerbooter.com/)
 
 
 
