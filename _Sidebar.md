@@ -33,6 +33,6 @@
 
 Twitch.TV and Youtube Tech Streamers
 
-[My Followers](https://github.com/BraveBrowserFan/the_gaming_skulls)
+[My Twitch.TV Followers](https://github.com/BraveBrowserFan/the_gaming_skulls/wiki)
 
 
