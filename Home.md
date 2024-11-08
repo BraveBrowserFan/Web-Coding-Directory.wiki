@@ -36,6 +36,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Llama Coder – AI Code Generator](https://llamacoder.together.ai/)
 
+* [Phind: AI search engine](https://www.phind.com/search?home=true)
+
 * [Tutorialspoint](https://www.tutorialspoint.com/index.htm)
 
 * [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
