@@ -4,7 +4,11 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Chat Blackbox: AI Code Generation, Code Chat, Code Search](https://www.blackbox.ai/)
 
+* [Beginner C Videos](https://www.youtube.com/playlist?list=PL9IEJIKnBJjG5H0ylFAzpzs9gSmW_eICB)
+
 * [BGforge](https://bgforge.net/) (Modding Infinity Engine, Fallout and other games)
+
+* [C++](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
 
 * [cppreference.com](https://en.cppreference.com/w/c/experimental/dynamic/strdup)
 
@@ -38,6 +42,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Phind: AI search engine](https://www.phind.com/search?home=true)
 
+* [Python Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU)
+
 * [Tutorialspoint](https://www.tutorialspoint.com/index.htm)
 
 * [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
@@ -48,6 +54,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Regex Tutorial—From Regex 101 to Advanced Regex](https://www.rexegg.com/)
 
+* [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall) - [DON'T Install WINDOWS Without Watching This FIRST!](https://www.youtube.com/watch?v=JUTdRZNqODY)
+
 * [W3Schools Online Web Tutorials](https://www.w3schools.com/)
 
-* [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall) - [DON'T Install WINDOWS Without Watching This FIRST!](https://www.youtube.com/watch?v=JUTdRZNqODY)
+
