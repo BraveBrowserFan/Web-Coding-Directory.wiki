@@ -44,6 +44,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Python Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU)
 
+* [TypeScript: JavaScript With Syntax For Types.](https://www.typescriptlang.org/)
+
 * [Tutorialspoint](https://www.tutorialspoint.com/index.htm)
 
 * [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
