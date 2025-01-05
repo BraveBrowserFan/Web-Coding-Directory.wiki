@@ -34,6 +34,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [MDN Web Docs](https://developer.mozilla.org/en-US/)
 
+* [MiniPerplx](https://mplx.run/)
+
 * [Online Markdown Editor - Dillinger, the Last Markdown Editor ever.](https://dillinger.io/)](https://dillinger.io/)
 
 * [LinuxQuestions.org](https://www.linuxquestions.org/)
