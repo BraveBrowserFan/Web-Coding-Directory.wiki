@@ -18,6 +18,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Database Administrators Stack Exchange](https://dba.stackexchange.com/)
 
+* [Dev1d](https://glad.dav1d.de/)
+
 * [DEV Community](https://dev.to/)
 
 * [DevDocs API Documentation](https://devdocs.io/)
