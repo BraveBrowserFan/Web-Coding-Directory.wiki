@@ -52,6 +52,8 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [Python Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU)
 
+* [Python Tutorials – Real Python](https://realpython.com/)
+
 * [TypeScript: JavaScript With Syntax For Types.](https://www.typescriptlang.org/)
 
 * [Tutorialspoint](https://www.tutorialspoint.com/index.htm)
@@ -59,8 +61,6 @@ Welcome to the Web-Coding-Directory wiki!
 * [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
 
 * [StackEdit – In-browser Markdown editor](https://stackedit.io/)](https://stackedit.io)
-
-* [Python Tutorials – Real Python](https://realpython.com/)
 
 * [regex101: build, test, and debug regex](https://regex101.com/)
 
