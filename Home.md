@@ -1,5 +1,7 @@
 Welcome to the Web-Coding-Directory wiki!
 
+* [86box](https://86box.net/)
+
 * [bolt.new](https://bolt.new/)
 
 * [Chat Blackbox: AI Code Generation, Code Chat, Code Search](https://www.blackbox.ai/)
@@ -26,7 +28,11 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [DevDocs API Documentation](https://devdocs.io/)
 
+* [DOSBox-x](https://dosbox-x.com/)
+
 * [freeCodeCamp.org](https://www.freecodecamp.org/)
+
+* [FreeDOS ](https://www.freedos.org/)
 
 * [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
 
