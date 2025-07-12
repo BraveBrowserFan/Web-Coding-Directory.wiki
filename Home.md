@@ -32,7 +32,7 @@ Welcome to the Web-Coding-Directory wiki!
 
 * [freeCodeCamp.org](https://www.freecodecamp.org/)
 
-* [FreeDOS ](https://www.freedos.org/)
+* [FreeDOS ](https://www.freedos.org/) - [FreeDOS - Fourms](https://www.freedos.org/forums/)
 
 * [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
 
