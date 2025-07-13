@@ -1,4 +1,5 @@
 Development Tools & Platforms
+
 [86box](https://86box.net/) – Emulation for older PCs.
 
 [bolt.new](https://bolt.new/) – Launch Bolt from browser (AI dev environment).
@@ -19,6 +20,7 @@ Development Tools & Platforms
 
 🧑‍💻 Programming Languages & Tutorials
 General
+
 [freeCodeCamp](https://www.freecodecamp.org/) – Learn coding for free.
 
 [GeeksforGeeks](https://www.geeksforgeeks.org/) – Coding & interview prep.
@@ -44,6 +46,7 @@ Python
 [Python Tutorials] – (Link needed; might be a duplicate.)
 
 TypeScript/JavaScript/CSS
+
 [TypeScript](https://www.typescriptlang.org/)
 
 [CSS-Tricks](https://css-tricks.com/)
@@ -57,6 +60,7 @@ TypeScript/JavaScript/CSS
 Regex Tutorial – Friendly guide to regular expressions.
 
 📚 Documentation & References
+
 [MDN Web Docs](https://developer.mozilla.org/) – Web standards docs.
 
 [W3Schools](https://www.w3schools.com/) – Beginner-friendly web tutorials.
@@ -64,6 +68,7 @@ Regex Tutorial – Friendly guide to regular expressions.
 [Database Administrators Stack Exchange](https://dba.stackexchange.com/)
 
 🤖 AI & Code Assistants
+
 Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io/)
 
 [Llama Coder](https://llamacoder.ai/) – AI code generator.
@@ -71,6 +76,7 @@ Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io
 [Phind](https://phind.com/) – AI-powered programming search.
 
 💾 Emulation & Systems
+
 [DOSBox-X](https://dosbox-x.com/) – Enhanced DOS emulator.
 
 [FreeDOS](https://www.freedos.org/) – Free DOS-compatible OS.
@@ -78,12 +84,15 @@ Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io
 [QEMU](https://www.qemu.org/) – Generic and open source machine emulator.
 
 🛠️ Windows Tools & Guides
+
 [UnattendedWinstall](https://github.com/automatic1234/unattendedWinstall) – Automate Windows setups.
 
 [How to migrate applications with Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) – Guide for app migration.
 
 🎮 Modding & Gaming
+
 [BGforge](https://www.bgforge.net/) – Modding Infinity Engine, Fallout, etc.
 
 🐧 Linux & Community Support
+
 [LinuxQuestions.org](https://www.linuxquestions.org/) – Linux support forum.
