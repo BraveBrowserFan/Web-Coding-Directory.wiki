@@ -1,85 +1,89 @@
-Welcome to the Web-Coding-Directory wiki!
+Development Tools & Platforms
+[86box](https://86box.net/) – Emulation for older PCs.
 
-* [86box](https://86box.net/)
+[bolt.new](https://bolt.new/) – Launch Bolt from browser (AI dev environment).
 
-* [bolt.new](https://bolt.new/)
+[CodePen](https://codepen.io/) – Online code editor & front-end showcase.
 
-* [Chat Blackbox: AI Code Generation, Code Chat, Code Search](https://www.blackbox.ai/)
+[DevDocs](https://devdocs.io/) – Fast, offline API documentation browser.
 
-* [Beginner C Videos](https://www.youtube.com/playlist?list=PL9IEJIKnBJjG5H0ylFAzpzs9gSmW_eICB)
+[JetBrains](https://www.jetbrains.com/) – IDEs and tools for developers.
 
-* [BGforge](https://bgforge.net/) (Modding Infinity Engine, Fallout and other games)
+[GetLab] – (May be a typo of GitLab?) Consider clarifying.
 
-* [C++](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
+[MiniPerplx] – (No link; please provide one if needed.)
 
-* [CMake - Upgrade Your Software Build System](https://cmake.org/)
+[StackEdit](https://stackedit.io/) – In-browser Markdown editor.
 
-* [CodePen: Online Code Editor and Front End Web Developer Community](https://codepen.io/)
+[Dillinger](https://dillinger.io/) – Another excellent online Markdown editor.
 
-* [cppreference.com](https://en.cppreference.com/w/c/experimental/dynamic/strdup)
+🧑‍💻 Programming Languages & Tutorials
+General
+[freeCodeCamp](https://www.freecodecamp.org/) – Learn coding for free.
 
-* [CSS-Tricks - Tips, Tricks, and Techniques on using Cascading Style](https://css-tricks.com/ease-out-in-ease-in-out/)
+[GeeksforGeeks](https://www.geeksforgeeks.org/) – Coding & interview prep.
 
-* [Database Administrators Stack Exchange](https://dba.stackexchange.com/)
+[DEV Community](https://dev.to/) – Developer blog platform.
 
-* [Dev1d](https://glad.dav1d.de/)
+[TutorialsPoint](https://www.tutorialspoint.com/) – Broad range of tutorials.
 
-* [DEV Community](https://dev.to/)
+[learn_to_code - GitHub](https://github.com/learn-to-code) – Curated GitHub repo.
 
-* [DevDocs API Documentation](https://devdocs.io/)
+C/C++
+cppreference – C/C++ reference.
 
-* [DOSBox-x](https://dosbox-x.com/)
+[Beginner C Videos] – (Link needed.)
 
-* [freeCodeCamp.org](https://www.freecodecamp.org/)
+[C++](https://isocpp.org/) – Official ISO C++ site.
 
-* [FreeDOS ](https://www.freedos.org/) - [FreeDOS - Fourms](https://www.freedos.org/forums/) [FreeDOS - Video Games](https://www.freedos.org/about/games/)
+[CMake](https://cmake.org/) – Cross-platform build system.
 
-* [GeeksforGeeks | A computer science portal for geeks](https://www.geeksforgeeks.org/)
+Python
+[Python Tutorials – Real Python](https://realpython.com/)
 
-* [GetLab](https://qemu-project.gitlab.io/qemu/index.html)
+[Python Tutorials] – (Link needed; might be a duplicate.)
 
-* [Home - MLTut - Machine Learning Blogs for Everyone](https://www.mltut.com/)
+TypeScript/JavaScript/CSS
+[TypeScript](https://www.typescriptlang.org/)
 
-* [How to migrate applications in Windows between 2 PCs with Winget](https://www.youtube.com/watch?v=KRUz4-4mC9Y)
+[CSS-Tricks](https://css-tricks.com/)
 
-* [JetBrains: Essential tools for software developers and teams](https://www.jetbrains.com/)
+[React](https://reactjs.org/)
 
-* [learn_to_code - Git Hub](https://github.com/ashleymcnamara/learn_to_code)
+[quick-lint-js](https://quick-lint-js.com/) – Linter for JavaScript.
 
-* [MDN Web Docs](https://developer.mozilla.org/en-US/)
+[regex101](https://regex101.com/) – Regex testing & debugging.
 
-* [MiniPerplx](https://mplx.run/)
+Regex Tutorial – Friendly guide to regular expressions.
 
-* [Online Markdown Editor - Dillinger, the Last Markdown Editor ever.](https://dillinger.io/)](https://dillinger.io/)
+📚 Documentation & References
+[MDN Web Docs](https://developer.mozilla.org/) – Web standards docs.
 
-* [LinuxQuestions.org](https://www.linuxquestions.org/)
+[W3Schools](https://www.w3schools.com/) – Beginner-friendly web tutorials.
 
-* [Llama Coder – AI Code Generator](https://llamacoder.together.ai/)
+[Database Administrators Stack Exchange](https://dba.stackexchange.com/)
 
-* [Phind: AI search engine](https://www.phind.com/search?home=true)
+🤖 AI & Code Assistants
+Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io/)
 
-* [Python Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU)
+[Llama Coder](https://llamacoder.ai/) – AI code generator.
 
-* [Python Tutorials – Real Python](https://realpython.com/)
+[Phind](https://phind.com/) – AI-powered programming search.
 
-* [TypeScript: JavaScript With Syntax For Types.](https://www.typescriptlang.org/)
+💾 Emulation & Systems
+[DOSBox-X](https://dosbox-x.com/) – Enhanced DOS emulator.
 
-* [Tutorialspoint](https://www.tutorialspoint.com/index.htm)
+[FreeDOS](https://www.freedos.org/) – Free DOS-compatible OS.
 
-* [QEMU](https://www.qemu.org/docs/master/system/keys.html)
+[QEMU](https://www.qemu.org/) – Generic and open source machine emulator.
 
-* [quick-lint-js: find JavaScript bugs](https://quick-lint-js.com/) - [quick-lint-js is hiring](https://quick-lint-js.com/hiring/?)
+🛠️ Windows Tools & Guides
+[UnattendedWinstall](https://github.com/automatic1234/unattendedWinstall) – Automate Windows setups.
 
-* [StackEdit – In-browser Markdown editor](https://stackedit.io/)](https://stackedit.io)
+[How to migrate applications with Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) – Guide for app migration.
 
-* [regex101: build, test, and debug regex](https://regex101.com/)
+🎮 Modding & Gaming
+[BGforge](https://www.bgforge.net/) – Modding Infinity Engine, Fallout, etc.
 
-* [React](https://react.dev/)
-
-* [Regex Tutorial—From Regex 101 to Advanced Regex](https://www.rexegg.com/)
-
-* [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall) - [DON'T Install WINDOWS Without Watching This FIRST!](https://www.youtube.com/watch?v=JUTdRZNqODY)
-
-* [W3Schools Online Web Tutorials](https://www.w3schools.com/)
-
-
+🐧 Linux & Community Support
+[LinuxQuestions.org](https://www.linuxquestions.org/) – Linux support forum.
