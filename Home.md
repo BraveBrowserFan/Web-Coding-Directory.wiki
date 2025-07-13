@@ -18,6 +18,8 @@ Development Tools & Platforms
 
 [Dillinger](https://dillinger.io/) – Another excellent online Markdown editor.
 
+---
+
 🧑‍💻 Programming Languages & Tutorials
 General
 
@@ -59,6 +61,8 @@ TypeScript/JavaScript/CSS
 
 Regex Tutorial – Friendly guide to regular expressions.
 
+----
+
 📚 Documentation & References
 
 [MDN Web Docs](https://developer.mozilla.org/) – Web standards docs.
@@ -67,6 +71,8 @@ Regex Tutorial – Friendly guide to regular expressions.
 
 [Database Administrators Stack Exchange](https://dba.stackexchange.com/)
 
+---
+
 🤖 AI & Code Assistants
 
 Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io/)
@@ -74,6 +80,8 @@ Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io
 [Llama Coder](https://llamacoder.ai/) – AI code generator.
 
 [Phind](https://phind.com/) – AI-powered programming search.
+
+----
 
 💾 Emulation & Systems
 
@@ -89,10 +97,13 @@ Chat Blackbox – Code chat & AI-based search (likely https://www.useblackbox.io
 
 [How to migrate applications with Winget](https://learn.microsoft.com/en-us/windows/package-manager/winget/) – Guide for app migration.
 
+-----
+
 🎮 Modding & Gaming
 
 [BGforge](https://www.bgforge.net/) – Modding Infinity Engine, Fallout, etc.
 
+----
 🐧 Linux & Community Support
 
 [LinuxQuestions.org](https://www.linuxquestions.org/) – Linux support forum.
