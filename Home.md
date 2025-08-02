@@ -90,6 +90,8 @@ cppreference – C/C++ reference.
 
 [CMake](https://cmake.org/) – Cross-platform build system.
 
+[Fixlinuxnow](https://fixlinuxnow.com/) Get targeted solutions for your specific Linux distribution.
+
 Python
 [Python Tutorials – Real Python](https://realpython.com/)
 
