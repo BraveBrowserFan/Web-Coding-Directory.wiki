@@ -63,6 +63,8 @@ Development Tools & Platforms
 
 [BGforge](https://www.bgforge.net/) – Modding Infinity Engine, Fallout, etc.
 
+[[Games and mods development for Windows, Linux and Mac - ModDB](https://www.moddb.com/)](url)
+
 ----
 🐧 Linux & Community Support
 
