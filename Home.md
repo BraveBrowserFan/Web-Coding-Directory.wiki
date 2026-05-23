@@ -75,41 +75,38 @@ Development Tools & Platforms
 🧑‍💻 Programming Languages & Tutorials
 General
 
-[freeCodeCamp](https://www.freecodecamp.org/) – Learn coding for free.
-
-[GeeksforGeeks](https://www.geeksforgeeks.org/) – Coding & interview prep.
-
-[DEV Community](https://dev.to/) – Developer blog platform.
-
-[Rust](https://docs.rs/)
-
-[TutorialsPoint](https://www.tutorialspoint.com/) – Broad range of tutorials.
-
-[learn_to_code - GitHub](https://github.com/learn-to-code) – Curated GitHub repo.
-
-C/C++
-cppreference – C/C++ reference.
-
 [Beginner C Videos] – (Link needed.)
 
-[C++](https://isocpp.org/) – Official ISO C++ site.
+[C++](https://isocpp.org/) – Official ISO C++ site. C/C++ cppreference – C/C++ reference.
+
+[CSS-Tricks](https://css-tricks.com/)
 
 [CMake](https://cmake.org/) – Cross-platform build system.
 
+[DEV Community](https://dev.to/) – Developer blog platform.
+
+[freeCodeCamp](https://www.freecodecamp.org/) – Learn coding for free.
+
 [Fixlinuxnow](https://fixlinuxnow.com/) Get targeted solutions for your specific Linux distribution.
+
+[GeeksforGeeks](https://www.geeksforgeeks.org/) – Coding & interview prep.
+
+[learn_to_code - GitHub](https://github.com/learn-to-code) – Curated GitHub repo.
 
 Python
 [Python Tutorials – Real Python](https://realpython.com/)
 
 [Python Tutorials] – (Link needed; might be a duplicate.)
 
+[TutorialsPoint](https://www.tutorialspoint.com/) – Broad range of tutorials.
+
 TypeScript/JavaScript/CSS
 
 [TypeScript](https://www.typescriptlang.org/)
 
-[CSS-Tricks](https://css-tricks.com/)
-
 [React](https://reactjs.org/)
+
+[Rust](https://docs.rs/)
 
 [quick-lint-js](https://quick-lint-js.com/) – Linter for JavaScript.
 
