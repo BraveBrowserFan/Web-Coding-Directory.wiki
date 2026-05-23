@@ -81,6 +81,8 @@ General
 
 [DEV Community](https://dev.to/) – Developer blog platform.
 
+[Rust](https://docs.rs/)
+
 [TutorialsPoint](https://www.tutorialspoint.com/) – Broad range of tutorials.
 
 [learn_to_code - GitHub](https://github.com/learn-to-code) – Curated GitHub repo.
