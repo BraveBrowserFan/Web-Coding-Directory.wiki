@@ -115,3 +115,17 @@ TypeScript/JavaScript/CSS
 Regex Tutorial – Friendly guide to regular expressions.
 
 ---
+
+Spam Info
+
+[abusix](https://github.com/abusix)
+
+[abusix/xarf/tree/master/samples/negative](https://github.com/abusix/xarf/tree/master/samples/negative)
+
+[xarf/xarf-spec/tree/main/schemas](https://github.com/xarf/xarf-spec/tree/main/schemas)
+
+[misp-galaxy](https://github.com/MISP/misp-galaxy/blob/main/jq_all_the_things.sh)
+
+
+
+
